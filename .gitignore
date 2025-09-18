@@ -1,0 +1,28 @@
+# Archivos de Python
+*.pyc
+__pycache__/
+*.pyd
+*.so
+*.dist
+*.egg-info/
+.tox/
+
+# Entornos Virtuales
+venv/
+.venv/
+env/
+.env/
+
+# IDE y Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+.idea/
+
+# Varios
+build/
+dist/
+logs/
+media/
